@@ -1,0 +1,43 @@
+name: Daily Faculty Job Scraper
+
+# This tells GitHub WHEN to run the script
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs at midnight UTC every day
+  workflow_dispatch: # Allows you to click a button to run it manually
+
+# This grants permission to save the new JSON file back to the repository
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Get the files from your repository
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Step 2: Set up Python
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      # Step 3: Install the required libraries
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Step 4: Run your Python script!
+      - name: Run Scraper
+        run: python scraper.py
+
+      # Step 5: Save (commit) the updated database.json back to GitHub
+      - name: Commit and Push changes
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git add database.json
+          # Only commit if there are actually changes
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Automated database update" && git push)
