@@ -1,23 +1,23 @@
 [
-  {
-    "inst": "IIT Delhi",
-    "cat": "Central Government (IIT/ NIT / IIITs)",
-    "disc": "Computer Science & Engineering, Electrical Engineering",
-    "post": "Assistant Professor, Associate Professor, Professor",
-    "link": "https://home.iitd.ac.in/jobs-iitd/index.php"
-  },
-  {
-    "inst": "NIT Raipur",
-    "cat": "Central Government (IIT/ NIT / IIITs)",
-    "disc": "Civil Engineering, Computer Science & Engineering",
-    "post": "Assistant Professor",
-    "link": "https://nitrr.ac.in/advertisement.php"
-  },
-  {
-    "inst": "NSUT Delhi",
-    "cat": "State Government Institutes/Universities",
-    "disc": "Computer Science & Engineering, Electronics & Communication Engineering",
-    "post": "Associate Professor",
-    "link": "https://www.nsut.ac.in/teaching-post/105"
-  }
+    {
+        "inst": "IIT Delhi",
+        "cat": "Central Government (IIT/ NIT / IIITs)",
+        "disc": "Computer Science & Engineering, Electrical Engineering",
+        "post": "Assistant Professor, Associate Professor, Professor",
+        "link": "https://home.iitd.ac.in/jobs-iitd/index.php"
+    },
+    {
+        "inst": "NIT Raipur",
+        "cat": "Central Government (IIT/ NIT / IIITs)",
+        "disc": "Civil Engineering, Computer Science & Engineering",
+        "post": "Assistant Professor",
+        "link": "https://nitrr.ac.in/advertisement.php"
+    },
+    {
+        "inst": "NSUT Delhi",
+        "cat": "State Government Institutes/Universities",
+        "disc": "Computer Science & Engineering, Electronics & Communication Engineering",
+        "post": "Associate Professor",
+        "link": "https://www.nsut.ac.in/teaching-post/105"
+    }
 ]
